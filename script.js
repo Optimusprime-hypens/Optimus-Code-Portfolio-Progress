@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function() {
   // 1. Create a list of pages for the navigation menu
   const pages = [
     { name: "Home", file: "index.html", id: "index" },
-    { name: "About", file: "about.htm", id: "about" },
+    
     { name: "Protfolio", file: "protfolio.htm", id: "protfolio" }
   ];
 
